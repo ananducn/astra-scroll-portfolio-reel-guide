@@ -4,6 +4,10 @@ Build a scroll-controlled portfolio and show it on a laptop in a dark studio. St
 
 ![A retro computer coming apart](preview.webp)
 
+**See it live:** [anandu-cn-scroll-portfolio.vercel.app](https://anandu-cn-scroll-portfolio.vercel.app). Scroll slowly and watch the computer come apart.
+
+> **Note:** My live site is built with Next.js and has extra sections. This guide builds a simpler version with plain HTML, CSS and JavaScript. The scroll animation works the same way, so you haven’t missed a step.
+
 **Want the interactive version?** Download [ASTRA-Full-Guide.html](ASTRA-Full-Guide.html) and open it in your browser. It has a slider that takes the computer apart and a copy button for every prompt.
 
 ## 1. Make one shot
